@@ -14,7 +14,7 @@ It also finishes / augments some aspects of the modding support, to a small exte
 Quickly get started :
 
 - [How to install loader - start moddable version](./install-loader)
-- [How to install mods](./install_mods)
+- [How to install mods](./install-mods)
 
 ## As an author
 
