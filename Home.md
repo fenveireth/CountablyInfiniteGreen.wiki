@@ -9,7 +9,7 @@ Extra content is loaded from a Mods folder
 
 It also finishes / augments some aspects of the modding support, to a small extent
 
-## As a player:
+## As a player
 
 Quickly get started :
 
